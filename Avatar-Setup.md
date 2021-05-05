@@ -80,7 +80,7 @@ and
 |anim_left_eye_down|0|-1|
 |anim_left_eye_default|0|0|
 
-The idea being to map the correct animations to the correct positions in the map (left, up, right, down, center). Unity will then blend the animations together via 2D integration to produce the properly deformed eye.
+The idea being to map the correct animations to the correct positions in the map (left, up, right, down, center). Unity will then blend the animations together via 2D interpolation to produce the properly deformed eye.
 
 I also recommend playing with these values as mentioned above with blinking. I use the following values:
 
@@ -191,7 +191,7 @@ All the animations (except `in`) should include the tongue sticking out of the m
 |anim_mouth_tongue_down|0|-1|
 |anim_mouth_tongue_in|0|0|
 
-The idea being to map the correct animations to the correct positions in the map (left, up, right, down, in/neutral). Unity will then blend the animations together via 2D integration to produce the properly deformed eye.
+The idea being to map the correct animations to the correct positions in the map (left, up, right, down, in/neutral). Unity will then blend the animations together via 2D interpolation to produce the properly deformed eye.
 
 ### Other Lip Parameters
 
