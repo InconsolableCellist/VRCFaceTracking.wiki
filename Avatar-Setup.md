@@ -177,7 +177,7 @@ The tongue is a slightly more complicated setup, and good for seeing how to do s
 * `anim_mouth_tongue_down`
 * `anim_mouth_tongue_in`
 
-All the animations (except `in`) should include the tongue sticking out of the mouth, but don't animate the jaw if you're going to be controlling it with a parameter (like out `Jaw Open` layer above).
+All the animations (except `in`) should include the tongue sticking out of the mouth, but don't animate the jaw if you're going to be controlling it with a parameter (like our `Jaw Open` layer above).
 
 2. Create a new Blend Tree as the default state in the `Tongue` layer. Double click it to open it and make it a "2D Simple Directional" blend tree. Set the parameters to `TongueX` and `TongueY`.
 
